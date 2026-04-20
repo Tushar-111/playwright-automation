@@ -1,0 +1,27 @@
+[
+{
+    "name" : "Sham",
+    "username" : "justtest@gmail.com",
+    "userpassword" : "Tu@123456",
+    "InvalidPassword" : "viruuuu",
+    "URL" : "https://rahulshettyacademy.com/client",
+    "productName" : "iphone 13 pro"
+},
+
+{
+    "name" : "Rohit",
+    "username" : "vireshtest@gmail.com",
+    "userpassword" : "Viru@123456",
+    "InvalidPassword" : "tghjm",
+    "URL" : "https://rahulshettyacademy.com/client",
+    "productName" : "iphone 13 pro"
+},
+{
+    "name" : "Aryan",
+    "username" : "gudu@gmail.com",
+    "userpassword" : "Guddu@123",
+    "InvalidPassword" : "Guddu",
+    "URL" : "https://rahulshettyacademy.com/client",
+    "productName" : "iphone 13 pro"
+}
+]
